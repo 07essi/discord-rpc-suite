@@ -1,0 +1,27 @@
+{
+  "name": "discord-rpc-suite",
+  "version": "1.0.0",
+  "description": "Legitimate, fast, zero-dependency Discord Rich Presence (RPC) manager with modern Web UI, CLI, status cycler, and live preview.",
+  "main": "server.js",
+  "bin": {
+    "discord-rpc": "./cli.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "ui": "node cli.js ui",
+    "cli": "node cli.js",
+    "list": "node cli.js list",
+    "status": "node cli.js status"
+  },
+  "keywords": [
+    "discord",
+    "rpc",
+    "rich-presence",
+    "discord-rpc",
+    "status",
+    "gaming",
+    "ipc"
+  ],
+  "author": "Sanchit",
+  "license": "MIT"
+}
