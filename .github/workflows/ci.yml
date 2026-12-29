@@ -1,0 +1,19 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check JS syntax & CLI smoke
+        run: |
+          node --check server.js
+          node --check cli.js
+          node --check lib/cycler.js
+          node --check lib/discord-ipc.js
+          node --check lib/presets.js
+          node --check public/app.js
+          node cli.js list
